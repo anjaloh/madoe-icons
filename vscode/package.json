@@ -16,6 +16,10 @@
     "night"
   ],
   "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anjaloh/madoe-icons.git"
+  },
   "publisher": "anjaloh",
   "contributes": {
     "iconThemes": [

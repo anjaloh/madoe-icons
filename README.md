@@ -8,7 +8,8 @@ The icon shapes come from [Charmed Icons](https://github.com/littensy/charmed-ic
 The build paints each icon with the Madoe palette. See [NOTICE](NOTICE) for the origin and the
 license of each part. No trademark, sponsorship, or endorsement of a credited project is implied.
 
-Local-only for now: the repository has no remote, and no port is published.
+The source is at <https://github.com/anjaloh/madoe-icons>. No port is published to a catalog or a
+marketplace. Install each port from this repository.
 
 ![A file tree with Madoe Icons Night on the left and Madoe Icons Day on the right](orca/images/cover.png)
 

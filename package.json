@@ -2,7 +2,7 @@
   "name": "madoe-icons",
   "version": "0.1.0",
   "private": true,
-  "description": "Madoe Icons: file and folder icons for Orca in the colors of Madoe Night and Madoe Day",
+  "description": "Madoe Icons: file and folder icons for Orca, Zed, and VS Code in the colors of Madoe Night and Madoe Day",
   "license": "Apache-2.0",
   "type": "module",
   "scripts": {
@@ -12,7 +12,8 @@
     "lint": "oxlint",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "package:vscode": "node build.ts && mkdir -p dist && cd vscode && bunx @vscode/vsce package --allow-missing-repository --no-rewrite-relative-links --out ../dist/madoe-icons-$npm_package_version.vsix"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

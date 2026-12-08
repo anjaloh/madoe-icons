@@ -1,530 +1,1583 @@
 {
   "files": {
     "assembly": {
-      "extensions": ["asm"]
-    },
-    "astro": {
-      "extensions": ["astro"]
+      "extensions": [
+        "asm",
+        "a51",
+        "inc",
+        "nasm",
+        "s",
+        "ms",
+        "agc",
+        "ags",
+        "aea",
+        "argus",
+        "mitigus",
+        "binsource"
+      ]
     },
     "astro-config": {
-      "names": ["astro.config.mjs"]
+      "names": [
+        "astro.config.js",
+        "astro.config.mjs",
+        "astro.config.cjs",
+        "astro.config.ts",
+        "astro.config.cts",
+        "astro.config.mts"
+      ]
+    },
+    "astro": {
+      "languages": ["astro"],
+      "extensions": ["astro"]
     },
     "audio": {
-      "extensions": ["mp3", "wav", "ogg", "flac", "m4a"]
+      "extensions": [
+        "aac",
+        "aiff",
+        "alac",
+        "flac",
+        "m4a",
+        "m4p",
+        "mogg",
+        "mp3",
+        "oga",
+        "opus",
+        "wav",
+        "wma",
+        "wv",
+        "mid",
+        "midi",
+        "ogg"
+      ]
     },
     "binary": {
-      "extensions": ["bin", "exe", "dll", "so", "o"]
+      "languages": ["code-text-binary"],
+      "extensions": ["bin", "exe", "msi", "dll", "lib", "so", "dylib", "o", "obj", "a"]
+    },
+    "bun-lock": {
+      "names": ["bun.lock", "bun.lockb"]
     },
     "bun": {
       "names": ["bunfig.toml"]
     },
-    "bun-lock": {
-      "names": ["bun.lock"]
-    },
-    "c": {
-      "extensions": ["c"]
-    },
     "c-header": {
       "extensions": ["h"]
     },
+    "c": {
+      "languages": ["c"],
+      "extensions": ["c", "i", "mi"]
+    },
     "changelog": {
-      "names": ["changelog.md"]
+      "names": [
+        "changelog",
+        "changelog.md",
+        "changelog.rst",
+        "changelog.txt",
+        "changes",
+        "changes.md",
+        "changes.rst",
+        "changes.txt"
+      ]
     },
     "claude": {
-      "names": ["claude.md"]
+      "names": ["claude.md", "claude.local.md"]
     },
     "code-of-conduct": {
-      "names": ["code_of_conduct.md", "contributing.md"]
+      "names": [
+        "code_of_conduct",
+        "code_of_conduct.md",
+        "code_of_conduct.txt",
+        "contributing",
+        "contributing.md",
+        "contributing.txt",
+        "contributing.rst",
+        "funding.yml"
+      ]
     },
     "codeowners": {
-      "names": ["codeowners"]
+      "names": ["codeowners", "owners"]
     },
     "config": {
+      "languages": ["editorconfig", "ini", "properties", "spring-boot-properties"],
       "names": [
-        ".env.local",
-        ".env.example",
+        "cspell.json",
+        ".cspell.json",
         "biome.json",
-        ".oxlintrc.json",
-        ".oxfmtrc.json",
+        "biome.jsonc",
+        ".commitlintrc",
+        ".commitlintrc.js",
+        ".commitlintrc.cjs",
+        ".commitlintrc.ts",
+        ".commitlintrc.cts",
+        ".commitlintrc.json",
+        ".commitlintrc.yaml",
+        ".commitlintrc.yml",
+        ".commitlint.yaml",
+        ".commitlint.yml",
+        ".editorconfig",
+        ".env.defaults",
+        ".env.example",
+        ".env.sample",
+        ".env.template",
+        ".env.schema",
+        ".env.local",
+        ".env.dev",
         ".env.development",
-        ".env.production"
+        ".env.alpha",
+        ".env.e2e",
+        ".env.qa",
+        ".env.dist",
+        ".env.prod",
+        ".env.production",
+        ".env.stage",
+        ".env.staging",
+        ".env.preview",
+        ".env.test",
+        ".env.testing",
+        ".env.development.local",
+        ".env.qa.local",
+        ".env.production.local",
+        ".env.staging.local",
+        ".env.test.local",
+        ".env.uat",
+        ".env.cat",
+        "esbuild.js",
+        "esbuild.ts",
+        "esbuild.cjs",
+        "esbuild.mjs",
+        ".firebaserc",
+        "fvm_config.json",
+        "gatsby-config.js",
+        "gatsby-config.mjs",
+        "gatsby-config.ts",
+        ".graphqlconfig",
+        ".graphqlrc",
+        ".graphqlrc.json",
+        ".graphqlrc.js",
+        ".graphqlrc.cjs",
+        ".graphqlrc.ts",
+        ".graphqlrc.toml",
+        ".graphqlrc.yaml",
+        ".graphqlrc.yml",
+        ".huskyrc",
+        ".huskyrc.json",
+        ".huskyrc.js",
+        ".huskyrc.yaml",
+        ".huskyrc.yml",
+        ".prettierrc",
+        ".prettierrc.js",
+        ".prettierrc.cjs",
+        ".prettierrc.json",
+        ".prettierrc.json5",
+        ".prettierrc.yaml",
+        ".prettierrc.yml",
+        ".prettierrc.toml",
+        ".prettierrc.mjs",
+        ".prettierignore",
+        ".oxlintrc.json",
+        ".oxfmtrc.json"
       ],
       "extensions": [
-        "env",
-        "ini",
-        "conf",
-        "cfg",
-        "config",
-        "properties",
-        "editorconfig",
-        "prettierrc",
-        "prettierignore",
+        "config.json",
+        "config.yaml",
+        "config.yml",
+        "config.toml",
         "config.js",
+        "config.cjs",
         "config.mjs",
         "config.ts",
-        "config.cjs"
+        "config.lua",
+        "config.luau",
+        "ini",
+        "dlc",
+        "config",
+        "conf",
+        "properties",
+        "prop",
+        "settings",
+        "option",
+        "props",
+        "prefs",
+        "sln.dotsettings",
+        "sln.dotsettings.user",
+        "cfg",
+        "env",
+        "envrc"
       ]
     },
     "copilot": {
       "names": ["copilot-instructions.md"]
     },
-    "cpp": {
-      "extensions": ["cpp", "cc"]
-    },
     "cpp-header": {
-      "extensions": ["hpp", "hh"]
+      "extensions": ["hh", "hpp", "hxx", "h++", "hp", "tcc", "inl"]
+    },
+    "cpp": {
+      "languages": ["cpp"],
+      "extensions": ["cc", "cpp", "cxx", "c++", "cp", "mii", "ii"]
     },
     "cs": {
-      "extensions": ["cs", "csx"]
+      "languages": ["csharp"],
+      "extensions": ["cs", "csx", "csharp"]
     },
     "css": {
-      "extensions": ["css", "less"]
+      "languages": ["css"],
+      "extensions": ["css", "css.map", "less"]
     },
     "csv": {
-      "extensions": ["csv", "tsv", "xlsx"]
+      "languages": ["csv", "tsv", "psv"],
+      "extensions": ["csv", "tsv", "psv", "xls", "xlsx", "xlsm"]
     },
     "cursor": {
-      "names": [".cursorrules"]
+      "names": [
+        ".cursorignore",
+        ".cursorindexingignore",
+        ".cursorrules",
+        ".cursor",
+        ".cursor.json",
+        ".cursorrc"
+      ]
     },
     "dart": {
-      "extensions": ["dart"]
+      "languages": ["dart"],
+      "extensions": ["dart", "freezed.dart", "g.dart"]
     },
     "database": {
-      "extensions": ["sql", "sqlite", "db"]
+      "languages": ["sql"],
+      "extensions": [
+        "pdb",
+        "sql",
+        "pks",
+        "pkb",
+        "accdb",
+        "mdb",
+        "sqlite",
+        "sqlite3",
+        "pgsql",
+        "postgres",
+        "plpgsql",
+        "psql",
+        "db",
+        "db3",
+        "dat"
+      ]
     },
     "docker": {
+      "languages": ["dockerfile", "dockercompose"],
       "names": [
         "dockerfile",
+        "dockerfile.prod",
+        "dockerfile.production",
+        "dockerfile.alpha",
+        "dockerfile.beta",
+        "dockerfile.stage",
+        "dockerfile.staging",
+        "dockerfile.dev",
+        "dockerfile.development",
+        "dockerfile.local",
+        "dockerfile.test",
+        "dockerfile.testing",
+        "dockerfile.ci",
+        "dockerfile.web",
+        "dockerfile.worker",
+        "containerfile",
+        "containerfile.prod",
+        "containerfile.production",
+        "containerfile.alpha",
+        "containerfile.beta",
+        "containerfile.stage",
+        "containerfile.staging",
+        "containerfile.dev",
+        "containerfile.development",
+        "containerfile.local",
+        "containerfile.test",
+        "containerfile.testing",
+        "containerfile.ci",
+        "containerfile.web",
+        "containerfile.worker",
+        "docker-compose.yml",
+        "docker-compose.override.yml",
+        "docker-compose.prod.yml",
+        "docker-compose.production.yml",
+        "docker-compose.alpha.yml",
+        "docker-compose.beta.yml",
+        "docker-compose.stage.yml",
+        "docker-compose.staging.yml",
+        "docker-compose.dev.yml",
+        "docker-compose.development.yml",
+        "docker-compose.local.yml",
+        "docker-compose.test.yml",
+        "docker-compose.testing.yml",
+        "docker-compose.ci.yml",
+        "docker-compose.web.yml",
+        "docker-compose.worker.yml",
+        "docker-compose.yaml",
+        "docker-compose.override.yaml",
+        "docker-compose.prod.yaml",
+        "docker-compose.production.yaml",
+        "docker-compose.alpha.yaml",
+        "docker-compose.beta.yaml",
+        "docker-compose.stage.yaml",
+        "docker-compose.staging.yaml",
+        "docker-compose.dev.yaml",
+        "docker-compose.development.yaml",
+        "docker-compose.local.yaml",
+        "docker-compose.test.yaml",
+        "docker-compose.testing.yaml",
+        "docker-compose.ci.yaml",
+        "docker-compose.web.yaml",
+        "docker-compose.worker.yaml",
+        "compose.yaml",
+        "compose.override.yaml",
+        "compose.prod.yaml",
+        "compose.production.yaml",
+        "compose.alpha.yaml",
+        "compose.beta.yaml",
+        "compose.stage.yaml",
+        "compose.staging.yaml",
+        "compose.dev.yaml",
+        "compose.development.yaml",
+        "compose.local.yaml",
+        "compose.test.yaml",
+        "compose.testing.yaml",
+        "compose.ci.yaml",
+        "compose.web.yaml",
+        "compose.worker.yaml",
+        "compose.yml",
+        "compose.override.yml",
+        "compose.prod.yml",
+        "compose.production.yml",
+        "compose.alpha.yml",
+        "compose.beta.yml",
+        "compose.stage.yml",
+        "compose.staging.yml",
+        "compose.dev.yml",
+        "compose.development.yml",
+        "compose.local.yml",
+        "compose.test.yml",
+        "compose.testing.yml",
+        "compose.ci.yml",
+        "compose.web.yml",
+        "compose.worker.yml"
+      ],
+      "extensions": [
+        "dockerfile",
+        "containerfile",
+        "dockerignore",
+        "containerignore",
         "docker-compose.yml",
         "docker-compose.yaml",
-        "compose.yml",
-        "compose.yaml"
-      ],
-      "extensions": ["dockerfile", "dockerignore"]
+        "compose.yaml",
+        "compose.yml"
+      ]
     },
     "drizzle-orm": {
-      "names": ["drizzle.config.ts"]
+      "names": ["drizzle.config.ts", "drizzle.config.js"]
     },
     "eslint": {
       "names": [
+        ".eslintignore",
+        ".eslintcache,",
+        ".eslintrc.js",
+        ".eslintrc.cjs",
+        ".eslintrc.yaml",
+        ".eslintrc.yml",
+        ".eslintrc.json",
+        ".eslintrc-md.js",
+        ".eslintrc-jsdoc.js",
+        ".eslintrc",
         "eslint.config.js",
+        "eslint.config.cjs",
         "eslint.config.mjs",
         "eslint.config.ts",
-        ".eslintrc.js",
-        ".eslintrc.json",
-        ".eslintignore",
-        "eslint.config.cjs"
+        "eslint.config.cts",
+        "eslint.config.mts"
       ]
     },
     "event": {
-      "extensions": ["zap"]
+      "extensions": ["zap", "blink"]
     },
     "font": {
-      "extensions": ["woff", "woff2", "ttf", "otf"]
-    },
-    "fortran": {
-      "extensions": ["f90"]
+      "extensions": [
+        "woff",
+        "woff2",
+        "ttf",
+        "eot",
+        "suit",
+        "otf",
+        "bmap",
+        "fnt",
+        "odttf",
+        "ttc",
+        "font",
+        "fonts",
+        "sui",
+        "ntf",
+        "mrf"
+      ]
     },
     "fortran-fixed": {
-      "extensions": ["f"]
+      "extensions": ["f", "for", "f77"]
+    },
+    "fortran": {
+      "extensions": ["f90", "f95", "f03", "f08"]
     },
     "gemini-ai": {
-      "names": ["gemini.md"]
+      "names": [".aiexclude", "gemini.md"]
     },
     "git": {
-      "names": [".gitignore", ".gitattributes", ".gitmodules", ".gitkeep", ".gitconfig"],
-      "extensions": ["patch", "gitlab-ci.yml"]
+      "languages": ["git", "git-commit", "git-rebase", "ignore"],
+      "names": [
+        ".git",
+        ".gitignore",
+        ".gitmessage",
+        ".gitignore-global",
+        ".gitignore_global",
+        ".gitattributes",
+        ".gitattributes-global",
+        ".gitattributes_global",
+        ".gitconfig",
+        ".gitmodules",
+        ".gitkeep",
+        ".keep",
+        ".gitpreserve",
+        ".gitinclude",
+        ".git-blame-ignore",
+        ".git-blame-ignore-revs",
+        ".git-for-windows-updater",
+        "git-history",
+        ".gitpod.yml"
+      ],
+      "extensions": ["patch", "gitlab-ci.yml", "gitlab-ci.yaml"]
     },
     "gleam": {
+      "languages": ["gleam"],
+      "names": ["gleam.toml"],
       "extensions": ["gleam"]
     },
-    "go": {
-      "extensions": ["go"]
-    },
     "go-mod": {
-      "names": ["go.mod", "go.sum"]
+      "names": ["go.mod", "go.sum", "go.work", "go.work.sum"]
     },
-    "godot": {
-      "extensions": ["gd"]
+    "go": {
+      "languages": ["go"],
+      "extensions": ["go", "tmpl", "templ", "gotmpl", "gohtml", "go.tmp", "go.html"]
     },
     "godot-assets": {
-      "extensions": ["godot", "tscn"]
+      "names": [".gdignore", "._sc_", "_sc_"],
+      "extensions": [
+        "godot",
+        "tres",
+        "tscn",
+        "gdns",
+        "gdnlib",
+        "gdshader",
+        "gdshaderinc",
+        "gdextension"
+      ]
+    },
+    "godot": {
+      "languages": ["gdscript"],
+      "extensions": ["gd"]
     },
     "hcl": {
+      "languages": ["hcl"],
       "extensions": ["hcl"]
     },
     "html": {
-      "extensions": ["html", "htm"]
+      "languages": ["html"],
+      "extensions": ["htm", "html", "xhtml", "html_vm", "asp"]
     },
     "image": {
-      "extensions": ["png", "jpg", "jpeg", "gif", "webp", "avif", "ico", "bmp"]
+      "extensions": [
+        "png",
+        "jpeg",
+        "jpg",
+        "gif",
+        "ico",
+        "tif",
+        "tiff",
+        "psd",
+        "psb",
+        "ami",
+        "apx",
+        "avif",
+        "bmp",
+        "bpg",
+        "brk",
+        "cur",
+        "dds",
+        "dng",
+        "exr",
+        "fpx",
+        "gbr",
+        "img",
+        "jbig2",
+        "jb2",
+        "jng",
+        "jxr",
+        "pgf",
+        "pic",
+        "raw",
+        "webp",
+        "eps",
+        "afphoto",
+        "ase",
+        "aseprite",
+        "clip",
+        "cpt",
+        "heif",
+        "heic",
+        "kra",
+        "mdp",
+        "ora",
+        "pdn",
+        "reb",
+        "sai",
+        "tga",
+        "xcf",
+        "jfif",
+        "ppm",
+        "pbm",
+        "pgm",
+        "pnm",
+        "icns"
+      ]
     },
     "java": {
-      "extensions": ["java", "jar"]
-    },
-    "javascript": {
-      "extensions": ["js", "cjs", "mjs"]
+      "languages": ["java"],
+      "extensions": ["jar", "java", "class", "jsp"]
     },
     "javascript-config": {
       "names": ["jsconfig.json"],
-      "extensions": ["js.map"]
+      "extensions": ["jsconfig.json", "js.map", "mjs.map", "cjs.map"]
+    },
+    "javascript": {
+      "languages": ["javascript"],
+      "extensions": ["esx", "js", "cjs", "mjs"]
     },
     "json": {
-      "extensions": ["json", "jsonc", "json5", "jsonl", "webmanifest"]
+      "languages": ["json", "jsonl", "jsonc", "hjson", "snippets"],
+      "names": [
+        ".jscsrc",
+        ".jshintrc",
+        ".jsbeautifyrc",
+        ".esformatter",
+        "cdp.pid",
+        ".lintstagedrc",
+        ".whitesource"
+      ],
+      "extensions": [
+        "json",
+        "jsonc",
+        "tsbuildinfo",
+        "json5",
+        "jsonl",
+        "ndjson",
+        "hjson",
+        "webmanifest"
+      ]
     },
     "julia": {
+      "languages": ["julia", "juliamarkdown"],
       "extensions": ["jl"]
     },
     "just": {
-      "names": ["justfile"]
+      "names": ["justfile", ".justfile"],
+      "extensions": ["just"]
     },
     "key": {
-      "extensions": ["pem", "key", "pub"]
+      "names": [".htpasswd"],
+      "extensions": ["pub", "key", "pem", "asc", "gpg", "passwd", "keystore"]
     },
     "kotlin": {
       "extensions": ["kt", "kts"]
     },
     "latex": {
-      "extensions": ["tex"]
+      "languages": ["tex", "doctex", "latex", "latex-expl3"],
+      "extensions": ["tex", "sty", "dtx", "ltx"]
     },
     "license": {
-      "names": ["license", "license.md", "license.txt", "licence", "notice", "copying"],
-      "extensions": ["crt"]
+      "names": [
+        "copying",
+        "copying.md",
+        "copying.rst",
+        "copying.txt",
+        "copyright",
+        "copyright.md",
+        "copyright.rst",
+        "copyright.txt",
+        "license",
+        "license-agpl",
+        "license-apache",
+        "license-bsd",
+        "license-mit",
+        "license-gpl",
+        "license-lgpl",
+        "unlicense",
+        "license.md",
+        "license.rst",
+        "license.txt",
+        "licence",
+        "licence-agpl",
+        "licence-apache",
+        "licence-bsd",
+        "licence-mit",
+        "licence-gpl",
+        "licence-lgpl",
+        "unlicence",
+        "licence.md",
+        "licence.rst",
+        "licence.txt",
+        "notice"
+      ],
+      "extensions": ["cer", "cert", "crt", "pfx"]
     },
     "lock": {
       "extensions": ["lock"]
     },
+    "lua-config": {
+      "names": [
+        ".luacheckrc",
+        "stylua.toml",
+        ".stylua.toml",
+        ".styluaignore",
+        "selene.toml",
+        "selene_defs.yml",
+        "selene_defs.yaml",
+        "selene-defs.yml",
+        "selene-defs.yaml",
+        "selene_definitions.yml",
+        "selene_definitions.yaml",
+        "selene-definitions.yml",
+        "selene-definitions.yaml",
+        "js-to-lua.config.js"
+      ]
+    },
     "lua": {
+      "languages": ["lua"],
       "extensions": ["lua"]
     },
-    "lua-config": {
-      "names": ["stylua.toml"]
-    },
-    "luau": {
-      "extensions": ["luau"]
-    },
     "luau-config": {
-      "names": [".luaurc"]
+      "names": [
+        ".luaurc",
+        ".robloxrc",
+        ".luau-analyze.json",
+        "luau-analyze.json",
+        ".luau-lsp.json",
+        "luau-lsp.json"
+      ]
     },
     "luau-def": {
-      "extensions": ["d.luau"]
+      "extensions": ["d.luau", "h.luau"]
+    },
+    "luau": {
+      "languages": ["luau"],
+      "extensions": ["luau"]
     },
     "makefile": {
-      "names": ["makefile"],
+      "languages": ["makefile"],
+      "names": ["makefile", "gnumakefile", "kbuild"],
       "extensions": ["mk"]
     },
     "markdown": {
+      "languages": ["markdown"],
       "extensions": ["md", "markdown", "rst"]
     },
     "markdownx": {
       "extensions": ["mdx"]
     },
-    "nest": {
-      "names": ["nest-cli.json"]
-    },
     "nest-controller": {
-      "extensions": ["controller.ts"]
+      "extensions": ["controller.ts", "controller.js"]
     },
     "nest-decorator": {
-      "extensions": ["decorator.ts"]
+      "extensions": ["decorator.ts", "decorator.js"]
     },
     "nest-filter": {
-      "extensions": ["filter.ts"]
+      "extensions": ["filter.ts", "filter.js"]
     },
     "nest-gateway": {
-      "extensions": ["gateway.ts"]
+      "extensions": ["gateway.ts", "gateway.js"]
     },
     "nest-guard": {
-      "extensions": ["guard.ts"]
+      "extensions": ["guard.ts", "guard.js"]
     },
     "nest-interceptor": {
-      "extensions": ["interceptor.ts"]
+      "extensions": ["interceptor.ts", "interceptor.js"]
     },
     "nest-middleware": {
-      "extensions": ["middleware.ts"]
+      "extensions": ["middleware.ts", "middleware.js"]
     },
     "nest-module": {
-      "extensions": ["module.ts"]
+      "extensions": ["module.ts", "module.js"]
     },
     "nest-pipe": {
-      "extensions": ["pipe.ts"]
+      "extensions": ["pipe.ts", "pipe.js"]
     },
     "nest-resolver": {
-      "extensions": ["resolver.ts"]
+      "extensions": ["resolver.ts", "resolver.js"]
     },
     "nest-service": {
-      "extensions": ["service.ts"]
+      "extensions": ["service.ts", "service.js"]
+    },
+    "nest": {
+      "names": ["nest-cli.json", ".nest-cli.json", "nestconfig.json", ".nestconfig.json"]
     },
     "next": {
-      "names": ["next.config.js", "next.config.mjs", "next.config.ts"]
+      "names": ["next.config.js", "next.config.mjs", "next.config.ts", "next.config.mts"]
     },
     "nim": {
-      "extensions": ["nim"]
+      "languages": ["nim", "nimble"],
+      "extensions": ["nim", "nims", "nimble", "paths"]
     },
     "nix": {
+      "languages": ["nix"],
       "names": ["flake.lock"],
       "extensions": ["nix"]
     },
     "node": {
-      "names": ["package.json", ".nvmrc", ".node-version", "pnpm-lock.yaml", "pnpm-workspace.yaml"]
-    },
-    "npm": {
-      "names": [".npmrc"]
+      "names": [
+        "package.json",
+        ".nvmrc",
+        ".esmrc",
+        ".node-version",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        ".pnpmfile.cjs"
+      ]
     },
     "npm-lock": {
       "names": ["package-lock.json"]
     },
+    "npm": {
+      "names": [".npmignore", ".npmrc"]
+    },
     "nuxt": {
-      "names": ["nuxt.config.ts"]
+      "names": [".nuxtignore", ".nuxtrc", "nuxt.config.js", "nuxt.config.ts"]
     },
     "odin": {
       "extensions": ["odin"]
     },
     "package-config": {
-      "names": ["cargo.toml", "composer.json", "deno.json"]
+      "names": [
+        "aftman.toml",
+        "cargo.toml",
+        "composer.json",
+        "foreman.toml",
+        "pesde.toml",
+        "pixi.toml",
+        "rokit.toml",
+        "rotriever.toml",
+        "uv.toml",
+        "deno.json",
+        "deno.jsonc",
+        "gemfile"
+      ]
     },
     "package-lock": {
-      "names": ["cargo.lock", "composer.lock", "deno.lock", "uv.lock"]
+      "names": [
+        "cargo.lock",
+        "composer.lock",
+        "pesde.lock",
+        "pixi.lock",
+        "poetry.lock",
+        "rotriever.lock",
+        "uv.lock",
+        "deno.lock",
+        "gemfile.lock"
+      ]
     },
     "pcss": {
-      "names": ["postcss.config.js", "postcss.config.cjs", "postcss.config.mjs"],
-      "extensions": ["pcss"]
+      "languages": ["postcss"],
+      "names": [
+        "postcss.config.js",
+        "postcss.config.cjs",
+        "postcss.config.mjs",
+        "postcss.config.ts",
+        "postcss.config.cts",
+        "postcss.config.mts",
+        ".postcssrc.js",
+        ".postcssrc.cjs",
+        ".postcssrc.ts",
+        ".postcssrc.cts",
+        ".postcssrc",
+        ".postcssrc.json",
+        ".postcssrc.yaml",
+        ".postcssrc.yml"
+      ],
+      "extensions": ["pcss", "sss"]
     },
     "pdf": {
       "extensions": ["pdf"]
     },
     "perl": {
-      "extensions": ["pl"]
+      "languages": ["perl", "perl6", "raku"],
+      "extensions": [
+        "pl",
+        "pm",
+        "pod",
+        "t",
+        "psgi",
+        "raku",
+        "rakumod",
+        "rakutest",
+        "rakudoc",
+        "nqp",
+        "p6",
+        "pl6",
+        "pm6"
+      ]
     },
     "php": {
-      "extensions": ["php"]
+      "languages": ["php"],
+      "extensions": ["php", "phtml"]
     },
     "powershell": {
-      "extensions": ["ps1", "psm1", "bat", "cmd"]
+      "languages": ["bat", "powershell"],
+      "extensions": ["bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc"]
     },
     "python": {
-      "names": ["pyproject.toml", "requirements.txt"],
-      "extensions": ["py"]
-    },
-    "react": {
-      "extensions": ["jsx"]
+      "languages": ["python"],
+      "names": [
+        "pyproject.toml",
+        "requirements.txt",
+        "requirements-dev.txt",
+        "requirements-test.txt",
+        ".python-version"
+      ],
+      "extensions": ["py", "pyc", "pyo", "pyd"]
     },
     "react-typescript": {
+      "languages": ["typescriptreact"],
       "extensions": ["tsx"]
     },
-    "readme": {
-      "names": ["readme.md", "readme"]
+    "react": {
+      "languages": ["javascriptreact"],
+      "extensions": ["jsx"]
     },
-    "roblox": {
-      "extensions": ["rbxl"]
+    "readme": {
+      "names": ["readme.md", "readme.rst", "readme.txt", "readme"]
     },
     "roblox-config": {
-      "extensions": ["project.json"]
+      "names": ["asphalt.toml", "tarmac.toml", "mantle.yml", "mantle.yaml"],
+      "extensions": ["project.json", "meta.json", "rbxp"]
     },
     "roblox-lock": {
-      "extensions": ["rbxl.lock"]
+      "names": ["asphalt.lock.toml", "tarmac-manifest.toml"],
+      "extensions": ["rbxl.lock", "rbxlx.lock", "mantle-state.yml", "mantle-state.yaml"]
     },
     "roblox-model": {
-      "extensions": ["rbxm"]
+      "extensions": ["rbxm", "rbxmx", "model.json"]
+    },
+    "roblox": {
+      "extensions": ["rbxl", "rbxlx"]
     },
     "ruby": {
-      "extensions": ["rb"]
-    },
-    "rust": {
-      "extensions": ["rs", "ron"]
+      "languages": ["ruby"],
+      "names": [".ruby-version"],
+      "extensions": ["rb", "erb", "rbs"]
     },
     "rust-config": {
-      "names": ["rustfmt.toml", "rust-toolchain.toml", "clippy.toml"]
+      "names": ["rustfmt.toml", ".rustfmt.toml", "rust-toolchain.toml", "clippy.toml"]
+    },
+    "rust": {
+      "languages": ["rust"],
+      "extensions": ["rs", "ron"]
     },
     "scala": {
-      "extensions": ["scala"]
+      "languages": ["scala"],
+      "extensions": ["scala", "sc"]
     },
     "scss": {
+      "languages": ["scss", "sass"],
       "extensions": ["scss", "sass"]
     },
     "security": {
-      "names": ["security.md"]
+      "names": ["security.md", "security.txt", "security"]
     },
     "shell": {
-      "names": ["pre-commit", "commit-msg"],
-      "extensions": ["sh", "bash", "zsh", "fish"]
+      "languages": ["shellscript", "awk"],
+      "names": [
+        "applypatch-msg",
+        "pre-applypatch",
+        "post-applypatch",
+        "pre-commit",
+        "prepare-commit-message",
+        "commit-msg",
+        "post-commit",
+        "pre-rebase",
+        "post-checkout",
+        "post-merge",
+        "pre-receive",
+        "update",
+        "post-receive",
+        "post-update",
+        "pre-auto-gc",
+        "post-rewrite",
+        "pre-push"
+      ],
+      "extensions": ["sh", "ksh", "csh", "tcsh", "zsh", "bash", "awk", "fish"]
     },
     "storybook": {
-      "extensions": ["stories.ts", "stories.tsx", "stories.jsx", "stories.mdx"]
+      "extensions": [
+        "story.svelte",
+        "stories.svelte",
+        "story.vue",
+        "stories.vue",
+        "stories.js",
+        "stories.jsx",
+        "stories.mdx",
+        "story.js",
+        "story.jsx",
+        "stories.ts",
+        "stories.tsx",
+        "storybook.ts",
+        "storybook.tsx",
+        "story.ts",
+        "story.tsx",
+        "story.mdx",
+        "stories.lua",
+        "stories.luau",
+        "story.lua",
+        "story.luau",
+        "storybook.lua",
+        "storybook.luau"
+      ]
     },
     "svelte": {
-      "names": ["svelte.config.js"],
+      "languages": ["svelte"],
+      "names": ["svelte.config.js", "svelte.config.ts", "svelte.config.cjs", "svelte.config.mjs"],
       "extensions": ["svelte"]
     },
     "svg": {
+      "languages": ["svg"],
       "extensions": ["svg"]
     },
     "swift": {
+      "languages": ["swift"],
       "extensions": ["swift"]
     },
     "tailwind": {
-      "names": ["tailwind.config.js", "tailwind.config.mjs", "tailwind.config.ts"]
+      "names": [
+        "tailwind.js",
+        "tailwind.ts",
+        "tailwind.config.js",
+        "tailwind.config.cjs",
+        "tailwind.config.mjs",
+        "tailwind.config.ts",
+        "tailwind.config.cts",
+        "tailwind.config.mts"
+      ]
     },
     "terraform": {
-      "extensions": ["tf", "tfvars"]
+      "languages": ["tf"],
+      "extensions": ["tf", "tf.json", "tfvars", "tfstate", "tfbackend"]
     },
     "test-blue": {
-      "names": ["jest.config.ts"],
-      "extensions": ["test.ts", "test.tsx", "spec.ts", "spec.tsx", "cy.ts", "e2e-spec.ts"]
+      "names": ["spec.lua", "test.lua", "tests.lua"],
+      "extensions": [
+        "spec.ts",
+        "spec.cts",
+        "spec.mts",
+        "cy.ts",
+        "e2e-spec.ts",
+        "e2e-spec.cts",
+        "e2e-spec.mts",
+        "test.ts",
+        "test.cts",
+        "test.mts",
+        "ts.snap",
+        "spec-d.ts",
+        "test-d.ts",
+        "spec.tsx",
+        "test.tsx",
+        "tsx.snap",
+        "cy.tsx",
+        "spec.lua",
+        "test.lua",
+        "jest.config.ts",
+        "jest.config.tsx",
+        "jest.config.lua",
+        "jest.setup.ts",
+        "jest.setup.tsx",
+        "jest.setup.lua",
+        "jest.teardown.ts",
+        "jest.teardown.tsx",
+        "jest.teardown.lua"
+      ]
     },
     "test-teal": {
-      "extensions": ["spec.luau"]
+      "names": ["spec.luau", "test.luau", "tests.luau"],
+      "extensions": [
+        "spec.luau",
+        "test.luau",
+        "jest.config.luau",
+        "jest.setup.luau",
+        "jest.teardown.luau"
+      ]
     },
     "test-yellow": {
-      "names": ["jest.config.js"],
-      "extensions": ["test.js", "test.jsx", "spec.js", "spec.jsx"]
+      "extensions": [
+        "spec.js",
+        "spec.cjs",
+        "spec.mjs",
+        "e2e-spec.js",
+        "e2e-spec.cjs",
+        "e2e-spec.mjs",
+        "test.js",
+        "test.cjs",
+        "test.mjs",
+        "js.snap",
+        "cy.js",
+        "spec.jsx",
+        "test.jsx",
+        "jsx.snap",
+        "cy.jsx",
+        "jest.config.js",
+        "jest.config.jsx",
+        "jest.setup.js",
+        "jest.setup.jsx",
+        "jest.teardown.js",
+        "jest.teardown.jsx"
+      ]
     },
     "text": {
-      "extensions": ["txt", "rtf", "docx"]
+      "languages": ["plaintext"],
+      "extensions": ["txt", "rtf", "doc", "docx"]
     },
     "todo": {
-      "names": ["todo.md", "todo"]
+      "names": ["todo.md", "todos.md", "todo.txt", "todos.txt", "todo", "todos"],
+      "extensions": ["todo"]
     },
     "toml": {
+      "languages": ["toml"],
       "extensions": ["toml"]
-    },
-    "typescript": {
-      "extensions": ["ts", "cts", "mts"]
     },
     "typescript-config": {
       "names": [
         "tsconfig.json",
         "tsconfig.app.json",
+        "tsconfig.editor.json",
+        "tsconfig.spec.json",
         "tsconfig.base.json",
         "tsconfig.build.json",
-        "tsconfig.node.json"
+        "tsconfig.eslint.json",
+        "tsconfig.lib.json",
+        "tsconfig.lib.prod.json",
+        "tsconfig.node.json",
+        "tsconfig.test.json",
+        "tsconfig.e2e.json",
+        "tsconfig.web.json",
+        "tsconfig.webworker.json",
+        "tsconfig.worker.json",
+        "tsconfig.config.json",
+        "tsconfig.vitest.json",
+        "tsconfig.cjs.json",
+        "tsconfig.esm.json",
+        "tsconfig.mjs.json",
+        "tsconfig.doc.json",
+        "tsconfig.paths.json",
+        "tsconfig.main.json",
+        "tsconfig.cypress-ct.json",
+        "tsconfig.components.json"
       ],
       "extensions": ["tsconfig.json"]
     },
     "typescript-def": {
-      "extensions": ["d.ts", "d.mts", "d.cts"]
+      "extensions": ["d.ts", "d.cts", "d.mts"]
+    },
+    "typescript": {
+      "languages": ["typescript"],
+      "extensions": ["ts", "cts", "mts"]
     },
     "video": {
-      "extensions": ["mp4", "mov", "webm", "mkv"]
+      "extensions": [
+        "webm",
+        "mkv",
+        "flv",
+        "vob",
+        "ogv",
+        "gifv",
+        "avi",
+        "mov",
+        "qt",
+        "wmv",
+        "yuv",
+        "rm",
+        "rmvb",
+        "mp4",
+        "m4v",
+        "mpg",
+        "mp2",
+        "mpeg",
+        "mpe",
+        "mpv",
+        "m2v"
+      ]
     },
     "visual-studio": {
-      "extensions": ["sln", "slnx", "csproj", "vcxproj"]
+      "languages": ["testOutput", "vb"],
+      "extensions": [
+        "csproj",
+        "ruleset",
+        "sln",
+        "slnx",
+        "suo",
+        "vb",
+        "vbs",
+        "vcxitems",
+        "vcxitems.filters",
+        "vcxproj",
+        "vcxproj.filters"
+      ]
     },
     "vite": {
       "names": [
         "vite.config.js",
+        "vite.config.mjs",
+        "vite.config.cjs",
         "vite.config.ts",
+        "vite.config.cts",
         "vite.config.mts",
         "vitest.config.ts",
         "vitest.config.mts",
+        "vitest.config.cts",
+        "vitest.config.js",
+        "vitest.config.mjs",
+        "vitest.config.cjs",
+        "vitest.workspace.js",
         "vitest.workspace.ts",
-        "vite.config.mjs",
-        "vitest.config.js"
+        "vitest.workspace.json"
       ]
     },
     "vscode": {
       "names": [".vscodeignore"],
-      "extensions": ["code-workspace", "vsix"]
+      "extensions": [
+        "vsixmanifest",
+        "vsix",
+        "code-workplace",
+        "code-workspace",
+        "code-profile",
+        "code-snippets",
+        ".vscode/json"
+      ]
     },
     "vue": {
+      "languages": ["vue"],
+      "names": [
+        "vue.config.js",
+        "vue.config.cjs",
+        "vue.config.mjs",
+        "vue.config.ts",
+        "vue.config.cts",
+        "vue.config.mts",
+        ".vuerc"
+      ],
       "extensions": ["vue"]
-    },
-    "wally": {
-      "names": ["wally.toml"]
     },
     "wally-lock": {
       "names": ["wally.lock"]
     },
+    "wally": {
+      "names": ["wally.toml"]
+    },
     "web-assembly": {
-      "extensions": ["wasm"]
+      "languages": ["wasm"],
+      "extensions": ["wasm", "wat"]
     },
     "workflow": {
-      "names": ["action.yml", "ci.yml"]
+      "languages": ["github-actions-workflow"],
+      "names": ["action.yml", "action.yaml", "ci.yml", "ci.yaml"],
+      "extensions": ["workflows/yml", "workflows/yaml"]
     },
     "xml": {
-      "extensions": ["xml", "xsd", "plist", "resx", "xaml", "axaml", "xsl"]
+      "languages": ["xml"],
+      "names": [".htaccess"],
+      "extensions": [
+        "xml",
+        "plist",
+        "xsd",
+        "dtd",
+        "xsl",
+        "xslt",
+        "resx",
+        "iml",
+        "xquery",
+        "tmlanguage",
+        "manifest",
+        "project",
+        "xml.dist",
+        "xml.dist.sample",
+        "dmn",
+        "jrxml",
+        "xaml",
+        "axaml"
+      ]
     },
     "yaml": {
+      "languages": ["yaml", "spring-boot-properties-yaml"],
       "extensions": ["yml", "yaml"]
-    },
-    "yarn": {
-      "names": [".yarnrc.yml"]
     },
     "yarn-lock": {
       "names": ["yarn.lock"]
+    },
+    "yarn": {
+      "names": [
+        ".yarnrc",
+        ".yarnclean",
+        ".yarn-integrity",
+        "yarn-error.log",
+        ".yarnrc.yml",
+        ".yarnrc.yaml",
+        "yarn.config.cjs"
+      ]
     },
     "zig": {
       "extensions": ["zig"]
     },
     "zip": {
-      "extensions": ["zip", "tar", "gz", "tgz", "7z", "rar", "xz", "zst"]
+      "extensions": [
+        "7z",
+        "arj",
+        "aseprite-extension",
+        "bz",
+        "bz2",
+        "gz",
+        "paq8n",
+        "paq8o",
+        "pkg",
+        "rar",
+        "tar",
+        "tbz",
+        "tbz2",
+        "tgz",
+        "xz",
+        "z",
+        "zip",
+        "zpaq",
+        "zst"
+      ]
     }
   },
   "folders": {
-    "admin": ["admin"],
-    "animation": ["animations"],
-    "assets": ["assets"],
-    "audio": ["audio"],
-    "auth": ["auth"],
-    "benchmark": ["benchmarks"],
-    "bin": ["binaries"],
-    "builder": ["builders"],
-    "camera": ["camera"],
-    "changesets": [".changeset"],
-    "client": ["client", "app", "apps"],
-    "commands": ["commands"],
-    "component": ["components"],
-    "config": ["config", ".config", ".husky", ".devcontainer"],
-    "connection": ["api"],
-    "constant": ["constants"],
-    "content": ["content"],
-    "context": ["context"],
-    "coverage": ["coverage", "e2e"],
-    "database": ["db", "data"],
-    "dist": ["dist", "build", "out", "bin", "obj", "target"],
-    "docs": ["docs"],
-    "effects": ["effects"],
-    "error": ["errors"],
-    "event": ["events"],
-    "fonts": ["fonts"],
-    "function": ["functions"],
-    "github": [".github", ".git"],
-    "hooks": ["hooks"],
-    "image": ["images", "img", "icons"],
-    "input": ["input"],
-    "javascript": ["js"],
-    "json": ["json"],
-    "layout": ["layouts", "ui"],
-    "lib": ["lib"],
-    "luau": ["luau"],
-    "lune": ["lune"],
-    "marketing": ["marketing"],
-    "middleware": ["middleware"],
-    "model": ["models"],
-    "module": ["modules", "mocks", "__mocks__", "fixtures", "plugins", "shared"],
+    "admin": ["admin", "admins", "manager", "managers", "moderator", "moderators", "moderation"],
+    "animation": ["animation", "animations", "anim", "anims", "animated"],
+    "assets": ["asset", "assets"],
+    "audio": ["audio", "audios", "sound", "sounds", "music", "aud", "auds"],
+    "auth": ["auth", "authentication", "auths", "authenticator", "authenticators", "security"],
+    "benchmark": [
+      "benchmark",
+      "benchmarks",
+      "bench",
+      "benches",
+      "benchs",
+      "performance",
+      "measure",
+      "measures",
+      "measurement"
+    ],
+    "bin": ["binaries", "binary"],
+    "builder": ["builder", "builders", "factory", "factories", "constructor", "constructors"],
+    "camera": [
+      "camera",
+      "cameras",
+      "viewmodel",
+      "viewmodels",
+      "lighting",
+      "viewport",
+      "viewports",
+      "thumbnail",
+      "thumbnails"
+    ],
+    "changesets": [".changesets", ".changeset"],
+    "client": ["client", "clients", "frontend", "frontends", "pwa", "app", "apps"],
+    "commands": ["commands", "command", "cli", "clis", "cmd", "cmds"],
+    "component": ["component", "components", "widget", "widgets", "fragments"],
+    "config": [
+      "config",
+      "cfg",
+      "cfgs",
+      "conf",
+      "confs",
+      ".config",
+      "configs",
+      "configuration",
+      "configurations",
+      "setting",
+      ".setting",
+      "settings",
+      ".settings",
+      "meta-inf",
+      "option",
+      "options",
+      "cypress",
+      ".cypress",
+      "debug",
+      "debugging",
+      ".devcontainer",
+      ".direnv",
+      ".docker",
+      ".fastlane",
+      ".firebase",
+      ".forgejo",
+      ".gitlab",
+      ".gradle",
+      ".husky",
+      ".idea",
+      ".kubernetes",
+      ".k8s",
+      ".next",
+      ".renovate",
+      ".turbo",
+      ".vercel",
+      ".now",
+      ".wxt"
+    ],
+    "connection": ["connection", "api", "apis", "connections", "integration", "integrations"],
+    "constant": ["constant", "constants", "const", "enum", "enums"],
+    "content": ["content", "contents", "storage"],
+    "context": ["context", "contexts"],
+    "coverage": [
+      "coverage",
+      "audit",
+      "audits",
+      ".nyc-output",
+      ".nyc_output",
+      "e2e",
+      "it",
+      "integration-test",
+      "integration-tests",
+      "__integration-test__",
+      "__integration-tests__"
+    ],
+    "database": [
+      "database",
+      "databases",
+      "db",
+      "sql",
+      "data",
+      "_data",
+      "datastore",
+      "datastores",
+      "save",
+      "saves",
+      "playerdata",
+      "player-data"
+    ],
+    "dist": [
+      "bin",
+      "bins",
+      "dist",
+      "dist-newstyle",
+      "out",
+      "build",
+      "release",
+      ".output",
+      "obj",
+      "target"
+    ],
+    "docs": [
+      "docs",
+      "_post",
+      "_posts",
+      "doc",
+      "document",
+      "documents",
+      "documentation",
+      "post",
+      "posts",
+      "article",
+      "articles"
+    ],
+    "effects": ["effects", "vfx", "particles"],
+    "error": ["error", "errors", "exception", "exceptions", "issue", "issues"],
+    "event": ["event", "events", "remote", "remotes"],
+    "fonts": ["fonts", "font", "typeface", "typefaces"],
+    "function": [
+      "function",
+      "functions",
+      "func",
+      "funcs",
+      "lambda",
+      "lambdas",
+      "logic",
+      "math",
+      "maths",
+      "calc",
+      "calcs",
+      "calculation",
+      "calculations"
+    ],
+    "github": [
+      "github",
+      ".github",
+      ".git",
+      "patches",
+      "githooks",
+      ".githooks",
+      "submodules",
+      ".submodules"
+    ],
+    "hooks": ["hooks", "hook", "composables", "composable"],
+    "image": [
+      "image",
+      "_images",
+      "_image",
+      "_imgs",
+      "_img",
+      "images",
+      "imgs",
+      "img",
+      "icons",
+      "icon",
+      "icos",
+      "ico",
+      "figures",
+      "figure",
+      "figs",
+      "fig",
+      "screenshot",
+      "screenshots",
+      "screengrab",
+      "screengrabs",
+      "pic",
+      "pics",
+      "picture",
+      "pictures",
+      "photo",
+      "photos",
+      "photograph",
+      "photographs"
+    ],
+    "input": ["input", "inputs", "device", "devices", "sensor", "sensors"],
+    "javascript": ["javascript", "js", "cjs", "esm"],
+    "json": ["json", "schema", "schemas"],
+    "layout": ["layout", "layouts", "_layouts", "ui", "uis", "interface", "screen", "screens"],
+    "lib": ["lib", "libs", "library", "libraries"],
+    "luau": ["luau", "lute", ".lute", ".pesde"],
+    "lune": ["lune", ".lune"],
+    "marketing": ["marketing", "product", "products", "passes", "gamepasses", "game-passes"],
+    "middleware": ["middleware", "middlewares", "core", "system", "systems"],
+    "model": ["model", "models", "redux", "rodux", "reflex"],
+    "module": [
+      "module",
+      "modules",
+      "mock",
+      "mocks",
+      "__mocks__",
+      "fixture",
+      "fixtures",
+      "__fixtures__",
+      "devpackages",
+      "serverpackages",
+      "vendor",
+      "vendors",
+      "plugin",
+      "plugins",
+      "_plugins",
+      "lune_packages",
+      "luau_packages",
+      "mod",
+      "mods",
+      "modding",
+      "extension",
+      "extensions",
+      "addon",
+      "addons",
+      "shared"
+    ],
     "node": ["node_modules"],
-    "nuxt": [".nuxt"],
-    "package": ["packages", "crates"],
-    "page": ["pages", "views"],
-    "provider": ["providers"],
-    "roblox": ["roblox"],
-    "routes": ["routes"],
-    "script": ["scripts"],
-    "server": ["server"],
-    "service": ["services", "workflows"],
-    "source": ["src"],
-    "storybook": [".storybook"],
-    "styles": ["styles", "css", "themes"],
-    "svg": ["svg"],
-    "temp": ["tmp", ".cache"],
-    "template": ["templates"],
-    "test": ["tests", "test", "__tests__", "__snapshots__"],
-    "types": ["types", "@types"],
-    "typescript": ["ts"],
-    "util": ["utils", "helpers"],
-    "video": ["videos"],
-    "vscode": [".vscode"],
-    "web": ["public", "static", "i18n", "locales", "wwwroot"],
+    "nuxt": ["nuxt", ".nuxt"],
+    "package": ["package", "packages", ".cargo", "pkg", "pkgs", "crate", "crates"],
+    "page": ["page", "pages", "view", "views", "html", "public_html"],
+    "provider": ["provider", "providers"],
+    "roblox": ["roblox", "roblox_packages", "place", "places", "universe", "universes"],
+    "routes": ["routes", "route", "router", "routers", "routing"],
+    "script": ["script", "scripts", "scripting"],
+    "server": ["server", "servers", "backend"],
+    "service": [
+      "service",
+      "services",
+      "controller",
+      "controllers",
+      "handler",
+      "handlers",
+      "actor",
+      "actors",
+      "workflow",
+      "workflows"
+    ],
+    "source": ["source", "sources", "src", "srcs", "code", "src-tauri"],
+    "storybook": ["storybook", ".storybook", "stories", "__stories__"],
+    "styles": [
+      "styles",
+      "sass",
+      "_sass",
+      "scss",
+      "_scss",
+      "css",
+      "stylesheet",
+      "stylesheets",
+      "style",
+      "theme",
+      "themes",
+      "palette",
+      "palettes"
+    ],
+    "svg": ["svg", "svgs"],
+    "temp": ["temp", ".temp", "tmp", ".tmp", "cached", "cache", ".cache"],
+    "template": ["template", "templates"],
+    "test": [
+      "test",
+      "tests",
+      "testing",
+      "__tests__",
+      "__snapshots__",
+      "__test__",
+      "spec",
+      "specs",
+      "ci",
+      ".ci",
+      "testroot"
+    ],
+    "types": [
+      "types",
+      "@types",
+      "typings",
+      "interfaces",
+      "include",
+      "includes",
+      "typedefs",
+      ".typedefs"
+    ],
+    "typescript": ["typescript", "ts", "tsx"],
+    "util": ["util", "utils", "utility", "utilities", "helper", "helpers"],
+    "video": ["video", "videos", "vid", "vids", "movie", "movies"],
+    "vscode": [".vscode", ".vscode-test"],
+    "web": [
+      "web",
+      "i18n",
+      "internationalization",
+      "lang",
+      "langs",
+      "language",
+      "languages",
+      "locale",
+      "locales",
+      "l10n",
+      "localization",
+      "translation",
+      "translate",
+      "translations",
+      ".tx",
+      "_site",
+      "public",
+      "www",
+      "wwwroot",
+      "website",
+      "site",
+      "browser",
+      "browsers",
+      "static"
+    ],
     "yarn": [".yarn"]
   }
 }

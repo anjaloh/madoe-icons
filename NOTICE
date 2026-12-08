@@ -75,12 +75,15 @@ Modifications: each color in each icon was replaced with a color of the
 Madoe palette, or a mix of two Madoe colors, one time for Madoe Night and
 one time for Madoe Day (scripts/recolor.ts, scripts/palette.ts). A namespace
 prefix was removed from the markup of 11 icons. The shapes are unchanged.
-The associations were reduced from approximately 1,940 to the 512 that Orca
-accepts, VS Code language IDs and path-qualified keys were removed, and a
-small number of names were added (associations.json; README.md lists the
-differences). One upstream icon, css3.svg, has no association upstream and
-is not in the plugin. The plugin icon in art/icon.svg reuses the folder
-shape of the generic Charmed Icons folder.
+The associations were written to associations.json in lowercase, a small
+number of names were added, and two folder names were moved to a different
+icon (README.md lists the differences). The Zed and VS Code ports use that
+table. Zed gets each name in three letter cases, without the VS Code
+language IDs and the path-qualified keys. The Orca port uses the 512 most
+common mappings (associations.orca.json), because Orca accepts no more.
+One upstream icon, css3.svg, has no association upstream and is not in a
+port. The Orca plugin icon in art/orca-icon.svg reuses the folder shape of
+the generic Charmed Icons folder.
 
 ================================================================================
 2. Material Icon Theme — 16 icons that the fork added

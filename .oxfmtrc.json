@@ -1,4 +1,14 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
-  "ignorePatterns": ["icons/", "upstream/"]
+  "ignorePatterns": [
+    "art/",
+    "orca/icons/",
+    "upstream/",
+    "vscode/icons/",
+    "vscode/themes/",
+    "vscode/CHANGELOG.md",
+    "vscode/README.md",
+    "zed/icon_themes/",
+    "zed/icons/"
+  ]
 }

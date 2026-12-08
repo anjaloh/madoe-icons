@@ -1,0 +1,185 @@
+Madoe Icons
+Copyright 2026 anjaloh
+
+This product includes material adapted from the third-party projects listed
+below. Madoe Icons as a whole is licensed under the Apache License,
+Version 2.0 (see LICENSE in this repository root). This NOTICE file is
+provided per Section 4(d) of that License and documents the origin and
+licenses of the adapted material.
+
+Madoe Icons is an independent, unaffiliated adaptation. It is not endorsed
+by, affiliated with, or a certified port of any project named below. There
+is no automatic sync with any upstream project: the upstream icons are
+frozen in upstream/ and only change when a human updates that directory.
+
+Many icons show the logo of a language, a tool, or a company. Those names
+and logos belong to their owners. Madoe Icons uses them only to identify
+file types, as the upstream icon themes do, and claims no rights in them
+and no sponsorship or endorsement.
+
+================================================================================
+1. Charmed Icons — icon artwork and file associations
+================================================================================
+
+All icon shapes come from Charmed Icons by Littensy, a file icon theme for
+VS Code.
+
+  Upstream repository : https://github.com/littensy/charmed-icons
+  Copyright            : Copyright 2024 Littensy
+  License              : MIT License (full text below, verbatim from
+                         LICENSE.md)
+  Latest commit        : a4220310e3bd90870444148a9f062968eae884da
+                         (2025-05-25), 249 icons
+
+Madoe Icons does not copy from that repository directly. It copies from the
+most complete open-source variant that was found on 2026-12-08, a fork that
+keeps all 249 original icons unchanged and adds 16 icons:
+
+  Fork                 : Charmed Nest Icons, by aaa-lt
+  Repository           : https://github.com/aaa-lt/charmed-icons
+  License              : MIT License. The fork keeps the LICENSE.md of
+                         Charmed Icons unchanged ("Copyright 2024 Littensy")
+                         and names no other copyright holder. Its README
+                         says "Original icons by littensy, Fork by aaa-lt".
+  Commit pinned        : 477e32c795e5ba8c4a0378e4c3287ef2b479ccda
+                         (2026-05-10), 265 icons
+  Files copied         : icons/*.svg (265 files) and LICENSE.md, unchanged,
+                         into upstream/charmed-icons/
+  Files referenced     : src/defaults/file-icons.ts and
+                         src/defaults/folder-icons.ts (the file and folder
+                         associations), scripts/palettes.ts (the names of
+                         the base palette colors)
+
+Other variants that were compared and not used, because each has fewer
+icons or the same 249 icons: lucas-barake/zed-charmed-icons,
+jmesrje/zed-charmed-icons, gkhanC/nerd-charmed-icons,
+rafaScalet/charmed-icons-plus, rafaScalet/Let-Icons,
+elsayedmohy/charmed-icons-jetbrains, sadan4/charmed-icons, and
+kricsleo/charmed-icons. Catppuccin Icons (catppuccin/vscode-icons) has more
+icons, but it is a separate project that Charmed Icons names as an
+inspiration, not a variant of Charmed Icons, and Madoe Icons copies nothing
+from it.
+
+--------------------------------------------------------------------------------
+Copyright 2024 Littensy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+Modifications: each color in each icon was replaced with a color of the
+Madoe palette, or a mix of two Madoe colors, one time for Madoe Night and
+one time for Madoe Day (scripts/recolor.ts, scripts/palette.ts). A namespace
+prefix was removed from the markup of 11 icons. The shapes are unchanged.
+The associations were written to associations.json in lowercase, a small
+number of names were added, and two folder names were moved to a different
+icon (README.md lists the differences). The Zed and VS Code ports use that
+table. Zed gets each name in three letter cases, without the VS Code
+language IDs and the path-qualified keys. The Orca port uses the 512 most
+common mappings (associations.orca.json), because Orca accepts no more.
+One upstream icon, css3.svg, has no association upstream and is not in a
+port. The Orca plugin icon in art/orca-icon.svg reuses the folder shape of
+the generic Charmed Icons folder.
+
+================================================================================
+2. Material Icon Theme — 16 icons that the fork added
+================================================================================
+
+The fork does not say where its 16 added icons come from. A comparison on
+2026-12-08 showed that they come from Material Icon Theme, so this notice
+gives that project the credit.
+
+  Upstream repository : https://github.com/material-extensions/vscode-material-icon-theme
+  Copyright            : Copyright (c) 2025 Material Extensions
+  License              : MIT License (full text below, verbatim from
+                         LICENSE; a copy is in
+                         upstream/material-icon-theme/LICENSE)
+  Commit compared      : 5aea966e6c80c3db69570e532d6dca604bdb15c6
+                         (2026-12-06)
+  Identical files      : claude.svg, copilot.svg, cursor.svg, gemini-ai.svg,
+                         and nest.svg are byte-for-byte equal to the files
+                         of the same name in icons/ of that commit.
+  Derived files        : nest-controller.svg, nest-decorator.svg,
+                         nest-filter.svg, nest-gateway.svg, nest-guard.svg,
+                         nest-interceptor.svg, nest-middleware.svg,
+                         nest-module.svg, nest-pipe.svg, nest-resolver.svg,
+                         and nest-service.svg have the shape of that
+                         nest.svg with a different fill color.
+
+--------------------------------------------------------------------------------
+The MIT License (MIT)
+Copyright (c) 2025 Material Extensions
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+Modifications: the same color replacement as in section 1.
+
+================================================================================
+3. Madoe — colors
+================================================================================
+
+The colors of the icons are copies of 14 color tokens of each variant of
+Madoe (palette.json of Madoe 0.1.0), frozen in palette.json of this
+repository.
+
+  Project              : Madoe, by anjaloh
+  Copyright            : Copyright 2026 anjaloh
+  License              : Apache License, Version 2.0 (full text: see
+                         LICENSE in this repository root)
+
+The NOTICE file of Madoe says where those colors come from. The two notices
+that pertain to the copied tokens are carried forward here.
+
+Grok Build — the neutral grayscale (sidebar, text, and muted text colors):
+
+  Upstream repository : https://github.com/xai-org/grok-build
+  Copyright            : Copyright 2023-2026 SpaceXAI
+  License              : Apache License, Version 2.0
+  Commit pinned        : 2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8
+
+Tokyo Night — the blue, purple, green, orange, red, cyan, and yellow accent
+hues:
+
+  Upstream repository : https://github.com/tokyo-night/tokyo-night-vscode-theme
+  Copyright            : Copyright (c) 2018-present Enkia
+  License              : MIT License (full text below, verbatim)
+  Commit pinned        : 7c0f11eaef322f293621ca7befe462214b7ea468
+
+--------------------------------------------------------------------------------
+The MIT License (MIT)
+
+Copyright (c) 2018-present Enkia
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+--------------------------------------------------------------------------------
+
+Modifications: Madoe has no magenta token. The magenta of the icons is an
+equal mix of the Madoe red and the Madoe purple. Tints and shades are mixes
+of one accent with a Madoe neutral color.

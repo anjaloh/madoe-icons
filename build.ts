@@ -2,48 +2,85 @@ import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { cover, coverIcons, icon } from "./scripts/art.ts";
+import { type Associations, iconNames } from "./scripts/associations.ts";
+import { iconPaths, iconTheme } from "./scripts/orca.ts";
 import type { Variant } from "./scripts/palette.ts";
 import { recolor } from "./scripts/recolor.ts";
-import { type Associations, iconPaths, iconTheme } from "./scripts/theme.ts";
+import { manifestVersions, sameVersion } from "./scripts/version.ts";
+import { vscodeIconTheme } from "./scripts/vscode.ts";
+import { zedIconTheme } from "./scripts/zed.ts";
 
 const root = dirname(fileURLToPath(import.meta.url));
 const check = process.argv.includes("--check");
 const read = (relative: string): Promise<string> => readFile(join(root, relative), "utf8");
+const json = (value: unknown): string => `${JSON.stringify(value, null, 2)}\n`;
+sameVersion(await manifestVersions(root));
 
-const versions = await Promise.all(
-  ["package.json", "orca-plugin.json"].map(
-    async (file) => (JSON.parse(await read(file)) as { version: string }).version,
-  ),
-);
-if (new Set(versions).size !== 1)
-  throw new Error(
-    `package.json and orca-plugin.json have different versions: ${versions.join(", ")}`,
-  );
-
-const palette: { variants: Variant[] } = JSON.parse(await read("palette.json"));
+const palette: { name: string; variants: Variant[] } = JSON.parse(await read("palette.json"));
+// The full table is for the platforms without a limit. Orca accepts 512 mappings, so it has its own table.
 const associations: Associations = JSON.parse(await read("associations.json"));
+const orcaAssociations: Associations = JSON.parse(await read("associations.orca.json"));
+const appearance = (name: Variant["appearance"]): Variant => {
+  const variant = palette.variants.find((candidate) => candidate.appearance === name);
+  if (!variant) throw new Error(`palette.json has no ${name} variant`);
+  return variant;
+};
 const files = new Map<string, string>();
+// Each directory of painted icons. A file there that the build does not write is stale.
+const iconDirs: string[] = [];
 
 for (const variant of palette.variants) {
-  const dir = `icons/${variant.id}`;
-  const theme = iconTheme(associations, dir);
-  files.set(`${dir}.json`, `${JSON.stringify(theme, null, 2)}\n`);
-  for (const path of new Set(iconPaths(theme))) {
-    const name = basename(path);
-    files.set(path, recolor(await read(`upstream/charmed-icons/icons/${name}`), variant, name));
-  }
+  const painted = new Map<string, string>();
+  const paint = async (name: string): Promise<string> => {
+    const done =
+      painted.get(name) ??
+      recolor(await read(`upstream/charmed-icons/icons/${name}.svg`), variant, `${name}.svg`);
+    painted.set(name, done);
+    return done;
+  };
+
+  const orcaDir = `icons/${variant.id}`;
+  const theme = iconTheme(orcaAssociations, orcaDir);
+  files.set(`orca/${orcaDir}.json`, json(theme));
+  for (const path of new Set(iconPaths(theme)))
+    files.set(`orca/${path}`, await paint(basename(path, ".svg")));
   for (const name of coverIcons)
-    if (!files.has(`${dir}/${name}.svg`))
+    if (!files.has(`orca/${orcaDir}/${name}.svg`))
       throw new Error(`The cover shows "${name}", which is not in ${variant.title}`);
+
+  for (const platform of ["zed", "vscode"])
+    for (const name of iconNames(associations))
+      files.set(`${platform}/icons/${variant.id}/${name}.svg`, await paint(name));
+  iconDirs.push(...["orca", "zed", "vscode"].map((platform) => `${platform}/icons/${variant.id}`));
 }
-// The art refers to the generated icons. README.md tells how to render it to images/.
-files.set("art/cover.svg", cover(palette.variants));
-files.set("art/icon.svg", icon(palette.variants));
+
+files.set(
+  "zed/icon_themes/madoe-icons.json",
+  json({
+    $schema: "https://zed.dev/schema/icon_themes/v0.3.0.json",
+    name: palette.name,
+    author: "anjaloh; icons adapted from Charmed Icons by Littensy",
+    themes: palette.variants.map((variant) => zedIconTheme(associations, variant)),
+  }),
+);
+files.set(
+  "vscode/themes/madoe-icons-icon-theme.json",
+  json(vscodeIconTheme(associations, appearance("dark"), appearance("light"))),
+);
+// The art refers to the generated Orca icons. README.md tells how to render it to orca/images/.
+files.set("art/orca-cover.svg", cover(palette.variants));
+files.set("art/orca-icon.svg", icon(palette.variants));
+// Include provenance and full licenses in each distributable extension.
+for (const name of ["LICENSE", "NOTICE"]) {
+  const text = await read(name);
+  for (const platform of ["orca", "zed", "vscode"]) files.set(`${platform}/${name}`, text);
+}
+files.set("vscode/README.md", await read("README.md"));
+files.set("vscode/CHANGELOG.md", await read("CHANGELOG.md"));
 
 let stale = false;
-// An icon that is no longer in associations.json must not stay in the plugin.
-for (const variant of palette.variants) {
-  const dir = `icons/${variant.id}`;
+// An icon that is no longer in an association table must not stay in a platform.
+for (const dir of iconDirs) {
   for (const name of await readdir(join(root, dir)).catch(() => [])) {
     if (files.has(`${dir}/${name}`)) continue;
     if (check) {

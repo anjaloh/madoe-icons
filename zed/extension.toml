@@ -1,0 +1,7 @@
+id = "madoe-icons"
+name = "Madoe Icons"
+version = "0.1.0"
+schema_version = 1
+authors = ["anjaloh"]
+description = "File and folder icons in the colors of Madoe Night and Madoe Day. Based on Charmed Icons."
+icon_themes = ["icon_themes/madoe-icons.json"]

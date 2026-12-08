@@ -30,3 +30,4 @@ Initial local release. Not published anywhere.
   fork, and Material Icon Theme) and of the colors (Madoe, Grok Build, and Tokyo Night). Each port
   has a copy.
 - Oxlint with type-aware rules (`npm run lint`) and Oxfmt (`npm run fmt`, `npm run fmt:check`).
+- GitHub Actions CI for the tests, the checks, and the VSIX package.

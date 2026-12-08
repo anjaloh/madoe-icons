@@ -106,6 +106,18 @@ npm run fmt:check
 Run `npm run build` after each change to `palette.json`, an association table, `scripts/`,
 `upstream/`, `README.md`, `CHANGELOG.md`, `LICENSE`, or `NOTICE`.
 
+### Continuous integration
+
+`.github/workflows/ci.yml` runs the commands above on each push to `main` and on each pull request:
+
+- **test:** `npm test` and `npm run check`.
+- **quality:** `typecheck`, `lint`, and `fmt:check`.
+- **package:** After the other jobs pass, it runs `npm run package:vscode`. It fails if the
+  committed files change. The VSIX is an artifact (`madoe-icons-vsix`).
+
+Each action is pinned to a commit SHA. All jobs use the Node version in `.node-version`.
+Dependabot (`.github/dependabot.yml`) updates the actions and the npm packages each week.
+
 ## Install: Orca
 
 The plugin has content only. Orca loads it without an approval. Orca 1.4.246 or later is necessary.

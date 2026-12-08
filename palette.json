@@ -1,0 +1,48 @@
+{
+  "name": "Madoe Icons",
+  "source": "Madoe 0.1.0, palette.json. The keys are Madoe color tokens and the values are copies.",
+  "variants": [
+    {
+      "id": "night",
+      "title": "Madoe Icons Night",
+      "appearance": "dark",
+      "colors": {
+        "panelBackground": "#111111",
+        "border": "#242424",
+        "editorBackground": "#0e0e0e",
+        "text": "#e1e1e1",
+        "editorForeground": "#c8c8c8",
+        "textMuted": "#787878",
+        "textAccent": "#7aa2f7",
+        "syntaxKeyword": "#bb9af7",
+        "error": "#f7768e",
+        "syntaxConstant": "#ff9e64",
+        "warning": "#e0af68",
+        "success": "#9ece6a",
+        "syntaxLinkText": "#73daca",
+        "syntaxLabel": "#7dcfff"
+      }
+    },
+    {
+      "id": "day",
+      "title": "Madoe Icons Day",
+      "appearance": "light",
+      "colors": {
+        "panelBackground": "#eaeaea",
+        "border": "#dedede",
+        "editorBackground": "#f6f6f6",
+        "text": "#262626",
+        "editorForeground": "#444444",
+        "textMuted": "#626262",
+        "textAccent": "#2f64d2",
+        "syntaxKeyword": "#7d4bc6",
+        "error": "#cd3048",
+        "syntaxConstant": "#c3691e",
+        "warning": "#a27612",
+        "success": "#378e23",
+        "syntaxLinkText": "#0c947c",
+        "syntaxLabel": "#0082aa"
+      }
+    }
+  ]
+}

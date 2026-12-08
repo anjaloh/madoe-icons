@@ -1,0 +1,2 @@
+# The upstream icons stay byte-for-byte as they are in the upstream repository.
+upstream/** -text

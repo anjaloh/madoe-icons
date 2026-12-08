@@ -1,0 +1,34 @@
+{
+  "manifestVersion": 2,
+  "id": "madoe-icons",
+  "name": "Madoe Icons",
+  "version": "0.1.0",
+  "description": "File and folder icons in the colors of Madoe Night and Madoe Day. Based on Charmed Icons.",
+  "author": {
+    "name": "anjaloh"
+  },
+  "license": "Apache-2.0",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "A file tree with an icon for each folder and file type: Madoe Icons Night on the left of a diagonal line and Madoe Icons Day on the right."
+  },
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "madoe-icons-night",
+        "title": "Madoe Icons Night",
+        "path": "icons/night.json"
+      },
+      {
+        "id": "madoe-icons-day",
+        "title": "Madoe Icons Day",
+        "path": "icons/day.json"
+      }
+    ]
+  }
+}
